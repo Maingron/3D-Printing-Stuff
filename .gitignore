@@ -1,6 +1,11 @@
 *.sc.lock
 *.sc.bak
 *.FCBak
+*.tmp
 
 # System Files
 .DS_Store
+.DS_Store?
+._*
+ehthumbs.db
+Thumbs.db

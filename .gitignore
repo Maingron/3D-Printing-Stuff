@@ -1,0 +1,6 @@
+*.sc.lock
+*.sc.bak
+*.FCBak
+
+# System Files
+.DS_Store

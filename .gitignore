@@ -2,6 +2,7 @@
 *.sc.bak
 *.FCBak
 *.tmp
+*.png~
 
 # System Files
 .DS_Store

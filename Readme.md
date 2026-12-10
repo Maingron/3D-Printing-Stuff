@@ -6,7 +6,7 @@
 <p align="center">
 <a href="https://github.com/Maingron/3D-Printing-Stuff" title="3D Printing Stuff on GitHub">GitHub</a>
 •
-<a href="https://gitlab.com/Maingron/3D-Printing-Stuff" title="3D Printing Stuff on GitLab">GitLab</a>
+<a href="https://thangs.com/designer/Maingron" title="3D Printing Stuff on Thangs">Thangs</a>
 </p>
 
 

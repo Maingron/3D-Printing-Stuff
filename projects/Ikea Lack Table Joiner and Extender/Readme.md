@@ -1,8 +1,14 @@
-# Ikea Lack Table Joiner and Extender
+<h1>Ikea Lack Table Joiner and Extender</h1>
+<p align="center">
+<a href="https://thangs.com/designer/Maingron/3d-model/Ikea%20Lack%20Table%20Joiner%20and%20Extender-1677242" title="Model on Thangs">Thangs</a>
+</p>
+<p>
+	Can be used to stack multiple Ikea LACK Tables <a href="#compatibility">See Compatibility</a>
+</p>
+<p>
+	Made by Maingron, 12-2026. Feel free to use and to leave a tip :)
+</p>
 
-Can be used to stack multiple Ikea LACK Tables [See Compatibility](#compatibility)
-
-Made by Maingron, 12-2026. Feel free to use and tip :)
 
 ## Index
 - [Index](#index)
